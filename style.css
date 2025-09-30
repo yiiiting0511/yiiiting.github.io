@@ -1,0 +1,75 @@
+:root {
+    --baby-blue: #A7C7E7;
+  }
+  
+  body {
+    font-family: "Noto Sans TC", sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+  }
+  
+  .resume-container {
+    max-width: 800px;
+    margin: 40px auto;
+    background-color: #fff;
+    padding: 40px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    border-radius: 8px;
+  }
+  
+  .profile-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .profile-text {
+    flex: 1;
+  }
+  
+  .profile-text h1 {
+    font-size: 2.8em;
+    margin-bottom: 10px;
+    color: var(--baby-blue);
+  }
+  
+  .eng-name {
+    font-size: 0.6em;
+    color: #666;
+    margin-left: 10px;
+  }
+  
+  .profile-photo img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  }
+  
+  .section {
+    margin-bottom: 30px;
+  }
+  
+  .section h2 {
+    font-size: 1.5em;
+    border-bottom: 2px solid var(--baby-blue);
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    color: var(--baby-blue);
+  }
+  
+  ul {
+    list-style-type: disc;
+    padding-left: 20px;
+  }
+  
+  .skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10px;
+  }
